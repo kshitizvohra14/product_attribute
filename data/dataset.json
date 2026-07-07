@@ -1,0 +1,1552 @@
+[
+  {
+    "id": 1,
+    "text": "Floor length chiffon bridesmaid dress with pleated bodice and V neckline available in sage and dusty blue",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [],
+      "length": [
+        "floor length"
+      ],
+      "embellishment": [
+        "pleated"
+      ],
+      "color": [
+        "sage",
+        "dusty blue"
+      ],
+      "category": [
+        "bridesmaid dress"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "text": "Sparkly sequin fitted prom gown featuring a deep illusion neckline and open back",
+    "labels": {
+      "silhouette": [
+        "fitted"
+      ],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "illusion neckline"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "sparkly",
+        "open back"
+      ],
+      "color": [],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "text": "Off shoulder satin ball gown with corset bodice and sweep train in royal navy",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [
+        "sweep train"
+      ],
+      "embellishment": [
+        "corset"
+      ],
+      "color": [
+        "royal navy"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "text": "Lace mermaid wedding dress with long sleeves and scalloped hem",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "scalloped hem"
+      ],
+      "color": [],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "text": "Short cocktail dress with feather trim and beaded waist detail",
+    "labels": {
+      "silhouette": [],
+      "fabric": [],
+      "neckline": [],
+      "sleeve": [],
+      "length": [
+        "short"
+      ],
+      "embellishment": [
+        "feather trim",
+        "beaded"
+      ],
+      "color": [],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "text": "Tulle A line evening gown with floral embroidery and cap sleeves",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "embroidery"
+      ],
+      "color": [],
+      "category": [
+        "evening gown"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "text": "Stretch jersey sheath dress with ruched waist and side slit",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "jersey"
+      ],
+      "neckline": [],
+      "sleeve": [],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [
+        "ruched"
+      ],
+      "color": [],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "text": "Strapless sweetheart neckline glitter gown with layered skirt",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "glitter"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [
+        "strapless"
+      ],
+      "length": [],
+      "embellishment": [
+        "layered"
+      ],
+      "color": [],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "text": "One shoulder draped chiffon dress with high slit and empire waist",
+    "labels": {
+      "silhouette": [
+        "empire"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "one shoulder"
+      ],
+      "sleeve": [],
+      "length": [
+        "high slit"
+      ],
+      "embellishment": [
+        "draped"
+      ],
+      "color": [],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "text": "Velvet winter formal dress with square neckline and puff sleeves",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [
+        "square neckline"
+      ],
+      "sleeve": [
+        "puff sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "formal dress"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "text": "Satin A line bridal gown with sweetheart neckline and chapel train in ivory",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [
+        "chapel train"
+      ],
+      "embellishment": [],
+      "color": [
+        "ivory"
+      ],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "text": "Sequin fitted cocktail dress with halter neckline and thigh high slit",
+    "labels": {
+      "silhouette": [
+        "fitted"
+      ],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [
+        "high slit"
+      ],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "text": "Chiffon empire waist bridesmaid dress with cap sleeves in blush pink",
+    "labels": {
+      "silhouette": [
+        "empire"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "blush pink"
+      ],
+      "category": [
+        "bridesmaid dress"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "text": "Lace fit and flare cocktail dress with boat neck and three quarter sleeves",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [
+        "boat neck"
+      ],
+      "sleeve": [
+        "three quarter sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "text": "Beaded mermaid evening gown with illusion sleeves and sweep train in emerald",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [],
+      "neckline": [],
+      "sleeve": [
+        "illusion sleeves"
+      ],
+      "length": [
+        "sweep train"
+      ],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "emerald"
+      ],
+      "category": [
+        "evening gown"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "text": "Tulle ball gown quinceanera dress with off shoulder neckline and floral appliques",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "appliques"
+      ],
+      "color": [],
+      "category": [
+        "quinceanera dress"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "text": "Satin slip dress with cowl neck and side slit in champagne",
+    "labels": {
+      "silhouette": [
+        "slip"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "cowl neck"
+      ],
+      "sleeve": [],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "champagne"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "text": "Sequin mini dress with long sleeves and high neck for a New Year party",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "high neck"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [
+        "mini"
+      ],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "party dress"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "text": "Chiffon maxi dress with V neckline and flutter sleeves in coral",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "flutter sleeves"
+      ],
+      "length": [
+        "maxi"
+      ],
+      "embellishment": [],
+      "color": [
+        "coral"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "text": "Velvet wrap dress with deep V neckline and long sleeves in wine red",
+    "labels": {
+      "silhouette": [
+        "wrap"
+      ],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "wine red"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "text": "Organza ball gown with sweetheart neckline and beaded bodice in gold",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "organza"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "gold"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "text": "Sheath midi dress with square neckline and cap sleeves in black",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [],
+      "neckline": [
+        "square neckline"
+      ],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [
+        "midi"
+      ],
+      "embellishment": [],
+      "color": [
+        "black"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "text": "Lace wedding gown with illusion neckline and long sleeves and cathedral train",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [
+        "illusion neckline"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [
+        "cathedral train"
+      ],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "text": "Satin fit and flare prom dress with one shoulder neckline in burgundy",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "one shoulder"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "burgundy"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "text": "Chiffon A line bridesmaid gown with pleated skirt and halter neckline in lavender",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "pleated"
+      ],
+      "color": [
+        "lavender"
+      ],
+      "category": [
+        "bridesmaid dress"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "text": "Glitter mermaid prom gown with off shoulder sleeves and side slit in silver",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "glitter"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "off shoulder sleeves"
+      ],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "silver"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "text": "Tulle princess ball gown with corset bodice and beaded appliques in white",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "corset",
+        "beaded",
+        "appliques"
+      ],
+      "color": [
+        "white"
+      ],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "text": "Jersey wrap dress with V neckline and short sleeves in navy",
+    "labels": {
+      "silhouette": [
+        "wrap"
+      ],
+      "fabric": [
+        "jersey"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "short sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "navy"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "text": "Sequin sheath cocktail dress with halter neckline and open back in black",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "open back"
+      ],
+      "color": [
+        "black"
+      ],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "text": "Chiffon empire waist maternity gown with cap sleeves and floor length hem in dusty rose",
+    "labels": {
+      "silhouette": [
+        "empire"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [
+        "floor length"
+      ],
+      "embellishment": [],
+      "color": [
+        "dusty rose"
+      ],
+      "category": [
+        "maternity dress"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "text": "Satin ball gown with off shoulder neckline and sweep train in champagne gold",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [
+        "sweep train"
+      ],
+      "embellishment": [],
+      "color": [
+        "champagne gold"
+      ],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "text": "Lace sheath dress with illusion neckline and three quarter sleeves in nude",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [
+        "illusion neckline"
+      ],
+      "sleeve": [
+        "three quarter sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "nude"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "text": "Velvet A line gown with square neckline and puff sleeves in forest green",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [
+        "square neckline"
+      ],
+      "sleeve": [
+        "puff sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "forest green"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "text": "Tulle fit and flare quinceanera dress with beaded bodice and cap sleeves in pink",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "pink"
+      ],
+      "category": [
+        "quinceanera dress"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "text": "Chiffon high low dress with V neckline and flutter sleeves in turquoise",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "flutter sleeves"
+      ],
+      "length": [
+        "high low"
+      ],
+      "embellishment": [],
+      "color": [
+        "turquoise"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "text": "Satin mermaid prom gown with sweetheart neckline and lace up back in red",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "lace up back"
+      ],
+      "color": [
+        "red"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "text": "Sequin mini dress with one shoulder neckline and long sleeves in copper",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "one shoulder"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [
+        "mini"
+      ],
+      "embellishment": [],
+      "color": [
+        "copper"
+      ],
+      "category": [
+        "party dress"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "text": "Lace ball gown wedding dress with illusion sleeves and beaded lace bodice",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "illusion sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "text": "Chiffon sheath dress with halter neckline and side slit in cobalt blue",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "cobalt blue"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "text": "Velvet fit and flare cocktail dress with off shoulder sleeves in maroon",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "off shoulder sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "maroon"
+      ],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "text": "Tulle A line prom gown with corset bodice and cap sleeves in periwinkle",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "corset"
+      ],
+      "color": [
+        "periwinkle"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "text": "Satin wrap dress with V neckline and three quarter sleeves in teal",
+    "labels": {
+      "silhouette": [
+        "wrap"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "three quarter sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "teal"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "text": "Lace mermaid gown with off shoulder neckline and chapel train in champagne",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [
+        "chapel train"
+      ],
+      "embellishment": [],
+      "color": [
+        "champagne"
+      ],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "text": "Glitter fitted cocktail dress with sweetheart neckline and open back in black",
+    "labels": {
+      "silhouette": [
+        "fitted"
+      ],
+      "fabric": [
+        "glitter"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "open back"
+      ],
+      "color": [
+        "black"
+      ],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "text": "Chiffon empire waist gown with illusion neckline and cap sleeves in sage green",
+    "labels": {
+      "silhouette": [
+        "empire"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "illusion neckline"
+      ],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "sage green"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "text": "Satin ball gown quinceanera dress with beaded bodice and off shoulder sleeves in blush",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "off shoulder sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "blush"
+      ],
+      "category": [
+        "quinceanera dress"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "text": "Jersey sheath dress with square neckline and cap sleeves in charcoal",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "jersey"
+      ],
+      "neckline": [
+        "square neckline"
+      ],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "charcoal"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "text": "Tulle mermaid prom gown with sweetheart neckline and side slit in ruby red",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "ruby red"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "text": "Velvet sheath cocktail dress with V neckline and long sleeves in plum",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "plum"
+      ],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "text": "Lace A line wedding dress with high neck and long sleeves and chapel train",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [
+        "high neck"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [
+        "chapel train"
+      ],
+      "embellishment": [],
+      "color": [],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "text": "Sequin ball gown with off shoulder neckline and beaded skirt in rose gold",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "sequin"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "rose gold"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "text": "Chiffon fit and flare bridesmaid dress with halter neckline in dusty blue",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "dusty blue"
+      ],
+      "category": [
+        "bridesmaid dress"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "text": "Satin sheath prom dress with one shoulder sleeve and thigh high slit in emerald green",
+    "labels": {
+      "silhouette": [
+        "sheath"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "one shoulder sleeve"
+      ],
+      "length": [
+        "high slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "emerald green"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "text": "Tulle ball gown with illusion neckline and beaded bodice in ivory white",
+    "labels": {
+      "silhouette": [
+        "ball gown"
+      ],
+      "fabric": [
+        "tulle"
+      ],
+      "neckline": [
+        "illusion neckline"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "ivory white"
+      ],
+      "category": [
+        "wedding dress"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "text": "Velvet wrap gown with deep V neckline and long sleeves in emerald",
+    "labels": {
+      "silhouette": [
+        "wrap"
+      ],
+      "fabric": [
+        "velvet"
+      ],
+      "neckline": [
+        "v neckline"
+      ],
+      "sleeve": [
+        "long sleeves"
+      ],
+      "length": [],
+      "embellishment": [],
+      "color": [
+        "emerald"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "text": "Chiffon A line evening gown with cap sleeves and floral embroidery in coral pink",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "cap sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "embroidery"
+      ],
+      "color": [
+        "coral pink"
+      ],
+      "category": [
+        "evening gown"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "text": "Satin fitted cocktail dress with sweetheart neckline and side slit in black",
+    "labels": {
+      "silhouette": [
+        "fitted"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "black"
+      ],
+      "category": [
+        "cocktail dress"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "text": "Lace fit and flare prom dress with illusion sleeves and beaded waistline in champagne",
+    "labels": {
+      "silhouette": [
+        "fit-and-flare"
+      ],
+      "fabric": [
+        "lace"
+      ],
+      "neckline": [],
+      "sleeve": [
+        "illusion sleeves"
+      ],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "champagne"
+      ],
+      "category": [
+        "prom gown"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "text": "Glitter mermaid gown with off shoulder neckline and sweep train in gold",
+    "labels": {
+      "silhouette": [
+        "mermaid"
+      ],
+      "fabric": [
+        "glitter"
+      ],
+      "neckline": [
+        "off shoulder"
+      ],
+      "sleeve": [],
+      "length": [
+        "sweep train"
+      ],
+      "embellishment": [],
+      "color": [
+        "gold"
+      ],
+      "category": [
+        "gown"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "text": "Chiffon maxi dress with halter neckline and side slit in mustard yellow",
+    "labels": {
+      "silhouette": [],
+      "fabric": [
+        "chiffon"
+      ],
+      "neckline": [
+        "halter"
+      ],
+      "sleeve": [],
+      "length": [
+        "maxi",
+        "side slit"
+      ],
+      "embellishment": [],
+      "color": [
+        "mustard yellow"
+      ],
+      "category": [
+        "dress"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "text": "Satin A line quinceanera gown with sweetheart neckline and beaded bodice in blush pink",
+    "labels": {
+      "silhouette": [
+        "a-line"
+      ],
+      "fabric": [
+        "satin"
+      ],
+      "neckline": [
+        "sweetheart"
+      ],
+      "sleeve": [],
+      "length": [],
+      "embellishment": [
+        "beaded"
+      ],
+      "color": [
+        "blush pink"
+      ],
+      "category": [
+        "quinceanera dress"
+      ]
+    }
+  }
+]

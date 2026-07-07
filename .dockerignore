@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.joblib
+src/eval_results.json
+.git
+.gitignore
+tests/
+demo.sh
+README.md

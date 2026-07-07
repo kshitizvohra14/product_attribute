@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  attribute-extractor:
+    build: .
+    image: product-attribute-extraction:latest
+    container_name: attribute-extractor
+    ports:
+      - "8000:7860"
+    restart: unless-stopped

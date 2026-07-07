@@ -1,0 +1,24 @@
+# Generated model artifacts (reproducible via `python3 train.py` / Dockerfile build step)
+attr_extract/src/model.joblib
+attr_extract/src/eval_results.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Rendered docs / demo artifacts
+*.pdf
+page-*.jpg
