@@ -1,3 +1,12 @@
+---
+title: Product Attribute Extraction
+emoji: 👗
+colorFrom: pink
+colorTo: purple
+sdk: docker
+pinned: false
+---
+
 # Product Attribute Extraction
 
 Converts unstructured product (fashion/apparel) descriptions into structured
