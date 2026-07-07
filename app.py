@@ -49,16 +49,11 @@ class ExtractResponse(BaseModel):
     mode: str
 
 
+from fastapi.responses import RedirectResponse
+
 @app.get("/")
 def root():
-    return {
-        "service": "Product Attribute Extraction API",
-        "endpoints": {
-            "POST /extract": "extract structured attributes from a product description",
-            "GET /health": "liveness check",
-            "GET /docs": "interactive API docs (Swagger UI)",
-        },
-    }
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health")
